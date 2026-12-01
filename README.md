@@ -277,6 +277,7 @@ Relevant documentation:
 ### Development and Testing Environments
 
 - Visual Studio
+- Xcode
 - Windows
 - macOS
 - Meta Horizon Link
