@@ -67,7 +67,7 @@ My individual contributions included:
 - Implemented Oculus Lip Sync and refined facial and body animation behavior for spoken AI responses.
 - Extended teammate-developed C++ AI and audio systems to support scripted spoken dialogue, per-exchange persona voice switching, and Oculus Lip Sync integration.
 - Diagnosed and resolved an audio feedback issue in which the conversational AI responded to its own generated speech by modifying existing audio processing code to gate microphone input during AI audio playback.
-- Contributed to desktop and standalone Meta Quest build testing, Android packaging, troubleshooting, and evaluation of platform-specific MetaHuman and lip-sync compatibility.
+- Successfully built a standalone Meta Quest APK that retained MetaHuman character integration, animation, and working Oculus Lip Sync, overcoming deployment limitations that would otherwise have required reverting to an earlier character implementation. This build became the team's final standalone APK.
 - Authored technical reference documents and user guides within the team's shared MkDocs documentation site, covering scenario development, implementation details, platform limitations, character and lip-sync integration, Android packaging, and troubleshooting.
 - Collaborated within a three-person Agile/Scrum team using a shared GitHub codebase, pull requests, and peer code reviews, contributing to integrated testing, troubleshooting, deployment, and final project delivery.
 
@@ -208,6 +208,7 @@ Morning Routine and Driving to a Job Interview were completed, while Preparing D
 
 My primary scenario-development responsibility was Driving to a Job Interview.
 
+
 ## Testing, Integration, and Deployment
 
 Development required testing individual interactions, complete objective sequences, character and dialogue behavior, and integrated application functionality.
@@ -223,9 +224,32 @@ My testing and troubleshooting contributions included:
 - Windows desktop build testing using Meta Quest through Meta Horizon Link
 - Android packaging and standalone Meta Quest compatibility testing
 
-The project also required evaluating differences between desktop and standalone Meta Quest deployment, including platform-specific constraints affecting character assets, animation, plugin compatibility, application packaging, and performance.
+### Standalone Meta Quest Deployment
 
-The final desktop demonstration linked above shows the integrated interview experience and complete Driving to a Job Interview scenario.
+One significant technical challenge involved retaining MetaHuman character integration, animation, and Oculus Lip Sync in the standalone Meta Quest APK.
+
+Earlier packaging attempts encountered compatibility limitations, and the alternative approach was to revert to an earlier character implementation that lacked lip sync and had limited animation functionality.
+
+I continued investigating the packaging and compatibility issues and successfully produced a standalone Meta Quest APK with the MetaHuman character, animation, and working Oculus Lip Sync.
+
+This build became the team's final standalone APK, preserving the improved character presentation and spoken dialogue behavior within the interview environment.
+
+### Final Build Configurations
+
+The project was delivered in two build configurations:
+
+| Feature | Windows Desktop Build | Standalone Meta Quest APK |
+|---|---|---|
+| MetaHuman character | Supported | Supported |
+| Oculus Lip Sync | Supported | Supported |
+| Character animation | Supported | Supported |
+| Interactive customer interview | Supported | Supported |
+| Driving to a Job Interview scenario | Supported | Unable to load |
+
+The Driving to a Job Interview scenario remained limited to the desktop build due to standalone deployment constraints.
+
+The personal demonstration linked above shows the final Windows desktop build running through Meta Horizon Link, including the customer interview and a complete playthrough of the driving scenario.
+
 
 ## Technical Documentation
 
@@ -341,7 +365,7 @@ The project strengthened my experience in:
 - integrating independently developed components within a shared codebase
 - investigating problems across interconnected gameplay, audio, animation, and UI systems
 - testing software across desktop and VR hardware environments
-- evaluating platform constraints and deployment trade-offs
+- investigating platform-specific compatibility issues and overcoming Android packaging limitations to preserve character animation and lip-sync functionality in a standalone VR application
 - using GitHub pull requests and peer code reviews in collaborative development
 - communicating implementation details through technical documentation and user guides
 
